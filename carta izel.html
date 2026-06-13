@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Izel ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0f172a,#1e1b4b,#312e81);
+color:white;
+overflow-x:hidden;
+}
+
+.hearts{
+position:fixed;
+width:100%;
+height:100%;
+pointer-events:none;
+z-index:-1;
+}
+
+.heart{
+position:absolute;
+color:#ff6b81;
+font-size:20px;
+animation:float 8s linear infinite;
+}
+
+@keyframes float{
+from{
+transform:translateY(100vh);
+opacity:0;
+}
+50%{
+opacity:1;
+}
+to{
+transform:translateY(-100px);
+opacity:0;
+}
+}
+
+.section{
+min-height:100vh;
+display:none;
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+.active{
+display:flex;
+}
+
+.card{
+max-width:700px;
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(10px);
+padding:30px;
+border-radius:25px;
+box-shadow:0 0 20px rgba(255,255,255,.15);
+text-align:center;
+animation:fade .8s;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+h1,h2{
+margin-bottom:20px;
+}
+
+p{
+line-height:1.8;
+margin-bottom:15px;
+}
+
+button{
+background:#ff4d6d;
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:30px;
+font-size:16px;
+cursor:pointer;
+margin-top:15px;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+.gallery{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+margin-top:20px;
+}
+
+.photo{
+height:180px;
+border:2px dashed rgba(255,255,255,.5);
+border-radius:15px;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+</style>
+</head>
+
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<div class="section active" id="page1">
+<div class="card">
+<h1>❤️ Para Izel ❤️</h1>
+
+<p>
+Hay personas que llegan a nuestra vida y la cambian sin darse cuenta.
+</p>
+
+<p>
+Esta página fue hecha especialmente para ti.
+</p>
+
+<button onclick="nextPage(2)">
+Comenzar ✨
+</button>
+
+</div>
+</div>
+
+<div class="section" id="page2">
+<div class="card">
+
+<h2>Nuestro comienzo 🌹</h2>
+
+<p>
+Todavía recuerdo cuando nos conocimos en la secundaria.
+</p>
+
+<p>
+Tú estabas en primero y yo en tercero.
+</p>
+
+<p>
+Quién iba a imaginar que aquella persona terminaría siendo tan importante para mí.
+</p>
+
+<button onclick="nextPage(3)">
+Continuar ❤️
+</button>
+
+</div>
+</div>
+
+<div class="section" id="page3">
+<div class="card">
+
+<h2>Mi recuerdo favorito ✨</h2>
+
+<p>
+Si me preguntaran cuál es uno de los recuerdos más bonitos que tengo contigo...
+</p>
+
+<p>
+Diría nuestras tardes de domingo.
+</p>
+
+<p>
+Porque no importaba el lugar ni la hora.
+Lo importante era compartir esos momentos contigo.
+</p>
+
+<button onclick="nextPage(4)">
+Seguir 📖
+</button>
+
+</div>
+</div>
+
+<div class="section" id="page4">
+<div class="card">
+
+<h2>10 meses 💖</h2>
+
+<p>
+Fueron 10 meses llenos de sonrisas,
+momentos especiales y recuerdos que siempre guardaré.
+</p>
+
+<p>
+Gracias por cada mensaje.
+</p>
+
+<p>
+Gracias por cada llamada.
+</p>
+
+<p>
+Gracias por cada momento compartido.
+</p>
+
+<button onclick="nextPage(5)">
+Ver fotos 📸
+</button>
+
+</div>
+</div>
+
+<div class="section" id="page5">
+<div class="card">
+
+<h2>Nuestras fotos 📸</h2>
+
+<div class="gallery">
+
+
+<div class="photo">
+<img src="IMG-20250904-WA0065.jpg" alt="Foto 1" style="width:100%;height:100%;object-fit:cover;border-radius:15px;">
+</div>
+
+<div class="photo">
+<img src="IMG-20250904-WA0070.jpg" alt="Foto 2" style="width:100%;height:100%;object-fit:cover;border-radius:15px;">
+</div>
+
+<div class="photo">
+<img src="IMG-20250904-WA0071.jpg" alt="Foto 3" style="width:100%;height:100%;object-fit:cover;border-radius:15px;">
+</div>
+
+<div class="photo">
+<img src="IMG-20251015-WA0052.jpg" alt="Foto 4" style="width:100%;height:100%;object-fit:cover;border-radius:15px;">
+</div>
+
+
+</div>
+
+</div>
+
+<button onclick="nextPage(6)">
+Carta Final 💌
+</button>
+
+</div>
+</div>
+
+<div class="section" id="page6">
+<div class="card">
+
+<h2>Para ti, Izel ❤️</h2>
+
+<p>
+No hice esto para convencerte de nada.
+</p>
+
+<p>
+Lo hice porque eres una persona muy especial para mí.
+</p>
+
+<p>
+Respeto tu situación.
+Respeto tus tiempos.
+Y respeto tus decisiones.
+</p>
+
+<p>
+Pero eso no cambia lo mucho que te aprecio.
+</p>
+
+<p>
+No sé qué nos depare el futuro.
+</p>
+
+<p>
+Pero sí sé que siempre agradeceré haberte conocido.
+</p>
+
+<p>
+Porque algunas personas dejan recuerdos...
+</p>
+
+<p>
+Y otras dejan huellas.
+</p>
+
+<p>
+Tú dejaste ambas.
+</p>
+
+<p>
+Con cariño,
+<br><b>Alan ❤️</b>
+</p>
+
+<button onclick="nextPage(7)">
+Última página ✨
+</button>
+
+</div>
+</div>
+
+<div class="section" id="page7">
+<div class="card">
+
+<h1>10 de junio ❤️</h1>
+
+<p>
+El día en que comenzó una de las historias más bonitas de mi vida.
+</p>
+
+<p>
+Gracias por leer hasta aquí.
+</p>
+
+<p>
+Siempre tendrás un lugar especial en mi corazón.
+</p>
+
+<h2>🌹 Izel 🌹</h2>
+
+</div>
+</div>
+
+<script>
+
+function nextPage(num){
+document.querySelectorAll('.section').forEach(sec=>{
+sec.classList.remove('active');
+});
+document.getElementById('page'+num).classList.add('active');
+}
+
+const hearts=document.getElementById('hearts');
+
+for(let i=0;i<25;i++){
+
+let heart=document.createElement('div');
+
+heart.className='heart';
+heart.innerHTML='❤️';
+
+heart.style.left=Math.random()*100+'%';
+heart.style.animationDuration=(5+Math.random()*5)+'s';
+heart.style.fontSize=(15+Math.random()*20)+'px';
+
+hearts.appendChild(heart);
+}
+
+</script>
+
+</body>
+</html>
